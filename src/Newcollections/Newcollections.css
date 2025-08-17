@@ -1,0 +1,23 @@
+.newcolloections{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 50vh;
+}
+.newcollections h1{
+    color: #171717;
+    font-size: 50px;
+    font-weight: 500;
+}
+.newcollections hr{
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    color: #252525;
+}
+.collections{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    margin-top: 40px;
+}
